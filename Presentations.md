@@ -2,7 +2,7 @@
 
 Welcome to my presentations repo, where I store all the slide decks and source code of my past events. 
 
-Here's a list of events that I presented at, with links to the folders/files: 
+Here's a list of events that I presented at, with links to the folders, files and demos: 
 #### [2020](https://github.com/mschoombee/Presentations/tree/master/2020)
 * [Power BI User Group Phoenix - May Virtual Meeting](https://github.com/mschoombee/Presentations/tree/master/2020/Power%20BI%20User%20Group%20Phoenix%20-%20May%20Virtual%20Meeting) 
   * [Advanced Power BI Modeling Techniques](https://github.com/mschoombee/Presentations/tree/master/2020/Power%20BI%20User%20Group%20Phoenix%20-%20May%20Virtual%20Meeting/Advanced%20Power%20BI%20Modeling%20Techniques)
