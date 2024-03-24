@@ -4,17 +4,33 @@ Welcome to my presentations repo, where I store all the slide decks and source c
 
 Here's a list of events with links to the folders, files and demos: 
 
-#### [2021](https://github.com/mschoombee/Presentations/tree/master/2021)
+#### [2024](https://github.com/mschoombee/Presentations/tree/main/2024)
+* [Data Saturday Phoenix](https://github.com/mschoombee/Presentations/tree/main/2024/Data%20Saturday%20Phoenix) 
+  * [Building a framework for orchestration in Azure Data Factory](https://github.com/mschoombee/Presentations/blob/main/2024/Data%20Saturday%20Phoenix/Building%20a%20framework%20for%20orchestration%20in%20Azure%20Data%20Factory.pdf)
+
+#### [2023](https://github.com/mschoombee/Presentations/tree/main/2023)
+* [Arizona Data Platform User Group](https://github.com/mschoombee/Presentations/tree/main/2023/Arizona%20Data%20Platform%20Users%20Group) 
+  * [Working with OAuth 2.0 APIs in Azure Data Factory](https://github.com/mschoombee/Presentations/blob/main/2023/Arizona%20Data%20Platform%20Users%20Group/Working%20with%20OAuth%202.0%20APIs%20in%20Azure%20Data%20Factory/Working%20with%20OAuth%202.0%20APIs%20in%20Azure%20Data%20Factory.pdf)
+
+#### [2022](https://github.com/mschoombee/Presentations/tree/main/2022)
+* [Arizona Data Platform User Group](https://github.com/mschoombee/Presentations/tree/main/2022/Arizona%20Data%20Platform%20User%20Group) 
+  * [Working with OAuth 2.0 APIs in Azure Data Factory](https://github.com/mschoombee/Presentations/blob/main/2022/Arizona%20Data%20Platform%20User%20Group/Working%20with%20OAuth%202.0%20APIs%20in%20Azure%20Data%20Factory/Working%20with%20OAuth%202.0%20APIs%20in%20Azure%20Data%20Factory.pdf)
+* [Hybrid Virtual Group](https://github.com/mschoombee/Presentations/tree/main/2022/Hybrid%20Virtual%20Group) 
+  * [Working with OAuth 2.0 APIs in Azure Data Factory](https://github.com/mschoombee/Presentations/blob/main/2022/Hybrid%20Virtual%20Group/Working%20with%20OAuth%202.0%20APIs%20in%20Azure%20Data%20Factory/Working%20with%20OAuth%202.0%20APIs%20in%20Azure%20Data%20Factory.pdf)
+
+#### [2021](https://github.com/mschoombee/Presentations/tree/main/2021)
 * [Santa Fe Data Platform User Group - Feb Virtual Meeting](https://github.com/mschoombee/Presentations/tree/main/2021/Santa%20Fe%20Data%20Platform%20User%20Group%20-%20Feb%20Virtual%20Meeting) 
   * [BIML-UP!! How I use BIML to speed up SSIS development](https://github.com/mschoombee/Presentations/blob/main/2021/Santa%20Fe%20Data%20Platform%20User%20Group%20-%20Feb%20Virtual%20Meeting/BIML-UP!!%20How%20I%20use%20BIML%20to%20speed%20up%20SSIS%20development.pdf)
+* [Hybrid Virtual Group](https://github.com/mschoombee/Presentations/tree/main/2021/Hybrid%20Virtual%20Group) 
+  * [BIML-UP!! How I use BIML to speed up SSIS development](https://github.com/mschoombee/Presentations/blob/main/2021/Hybrid%20Virtual%20Group/BIML-UP!!%20How%20I%20use%20BIML%20to%20speed%20up%20SSIS%20development/BIML-UP!!%20How%20I%20use%20BIML%20to%20speed%20up%20SSIS%20development.pdf)
 * [Data Saturday Southwest US](https://github.com/mschoombee/Presentations/tree/main/2021/Data%20Saturday%20Southwest%20US) 
   * [BIML-UP!! How I use BIML to speed up SSIS development](https://github.com/mschoombee/Presentations/blob/main/2021/Data%20Saturday%20Southwest%20US/BIML-UP!!%20How%20I%20use%20BIML%20to%20speed%20up%20SSIS%20development.pdf)
 
-#### [2020](https://github.com/mschoombee/Presentations/tree/master/2020)
+#### [2020](https://github.com/mschoombee/Presentations/tree/main/2020)
 * [Power BI User Group Phoenix - May Virtual Meeting](https://github.com/mschoombee/Presentations/tree/master/2020/Power%20BI%20User%20Group%20Phoenix%20-%20May%20Virtual%20Meeting) 
   * [Advanced Power BI Modeling Techniques](https://github.com/mschoombee/Presentations/tree/master/2020/Power%20BI%20User%20Group%20Phoenix%20-%20May%20Virtual%20Meeting/Advanced%20Power%20BI%20Modeling%20Techniques)
 
-#### [2019](https://github.com/mschoombee/Presentations/tree/master/2019)
+#### [2019](https://github.com/mschoombee/Presentations/tree/main/2019)
 * [Power Platform World Tour - Phoenix](https://github.com/mschoombee/Presentations/tree/master/2019/Power%20Platform%20World%20Tour%20-%20Phoenix)
   * [Advanced Power BI Modeling Techniques](https://github.com/mschoombee/Presentations/tree/master/2019/Power%20Platform%20World%20Tour%20-%20Phoenix/Advanced%20Power%20BI%20Modeling%20Techniques)
   * [Power BI Development Best Practices](https://github.com/mschoombee/Presentations/tree/master/2019/Power%20Platform%20World%20Tour%20-%20Phoenix/Power%20BI%20Development%20Best%20Practices)
